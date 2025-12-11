@@ -1,0 +1,1 @@
+print(f"Status code: {page.status_code}")
